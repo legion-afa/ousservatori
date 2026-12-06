@@ -107,6 +107,17 @@ const S = {};
     "https://www.nicematin.com/societe/justice/violences-en-marge-d-une-manifestation-antifasciste-a-nice-deux-jeunes-consideres-comme-des-sympathisants-de-l-ultradroite-condamnes-10687983"
   ],
   [
+    "nm23m",
+    "Nice Matin",
+    "23/03/2026",
+    "https://www.nicematin.com/faits-divers/apres-la-manifestation-lancee-par-la-cgt-spectacle-06-des-sympathisants-agresses-par-des-individus-cagoules-a-nice-10674068"
+  ],
+  [
+    "ac23m",
+    "Actu.fr",
+    "https://actu.fr/provence-alpes-cote-d-azur/nice_06088/violente-agression-dans-les-ruelles-du-vieux-nice-ce-que-l-on-sait-de-l-enquete_64051880.html"
+  ]
+  [
     "tf26",
     "TF1",
     "27/10/2026",
@@ -280,7 +291,7 @@ const EVENTS = [
     d: "2026-03-23",
     t: ["violence"],
     x: "Deux jeunes manifestant.e.s sont agressés par une dizaine d'individus près de la place Saint-François, après un rassemblement contre l'extrême droite, au lendemain de l'élection d'Éric Ciotti. Seconde agression plus tard dans la soirée au Subway du boulevard Jean-Jaurès, par un petit groupe. Les victimes disent avoir reconnu Paul P. dans les environs, un couteau sur lui.",
-    s: ["mou28"],
+    s: ["mou28", "nm23m", "ac23m", "nm26a"],
     media: [
       {
         type: "video",
