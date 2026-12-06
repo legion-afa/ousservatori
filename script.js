@@ -116,7 +116,7 @@ const S = {};
     "ac23m",
     "Actu.fr",
     "https://actu.fr/provence-alpes-cote-d-azur/nice_06088/violente-agression-dans-les-ruelles-du-vieux-nice-ce-que-l-on-sait-de-l-enquete_64051880.html"
-  ]
+  ],
   [
     "tf26",
     "TF1",
@@ -162,6 +162,18 @@ const S = {};
     "https://instagram.com/p/DgihB-OEa7g"
   ],
   [
+    "na01",
+    "Communiqué de Nissa Antifa",
+    "01/07/2026",
+    "https://www.instagram.com/p/DaQ2_HHE82i"
+  ],
+  [
+    "nr14",
+    "Communiqué de Nice Résistante",
+    "04/12/2026",
+    "https://instagram.com/p/DgihB-OEa7g"
+  ],
+  [
     "nmLGBT",
     "Nice Matin",
     "28/11/2026",
@@ -172,7 +184,7 @@ const S = {};
     "Libération",
     "28/11/2026",
     "https://www.liberation.fr/societe/le-centre-lgbt-de-nice-victime-dintimidations-de-la-part-du-groupuscule-dextreme-droite-aquila-popularis-20261201_S3Q5IH63RVDPHGCCV22ZOONNME/"
-],
+  ],
   [
     "lib2005",
     "Libération",
@@ -271,7 +283,7 @@ const EVENTS = [
     d: "2026-02-05",
     t: ["violence"],
     x: "Des étudiants qui tractaient sur le campus Carlone pendant les élections étudiantes sont attaqués par un groupe de la Cocarde Étudiante.",
-    s: [],
+    s: ["na01"],
     media: [],
   },
   {
