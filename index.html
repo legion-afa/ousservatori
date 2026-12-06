@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ousservatori Antifascista</title>
+<link rel="icon" type="image/png" href="assets/logos/legion.png">
+<link rel="shortcut icon" type="image/png" href="assets/logos/legion.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="logos" id="logos"></div>
+  <h1>Ousservatori Antifascista</h1>
+  <p class="lead">Observatoire de l'extrême droite violente en pays Niçois</p>
+  <nav><a href="#chronologie">Chronologie</a><a href="#collectifs">Collectifs</a><a href="#lieux">Lieux</a><a href="#temoigner">Témoigner</a></nav>
+</header>
+
+<main>
+  <section id="chronologie">
+    <div class="filters" id="filters" role="group" aria-label="Filtrer par période"></div>
+    <div class="layout">
+      <aside class="box media" aria-live="polite"><h3>Photos et vidéos</h3><div id="media"></div></aside>
+      <ol class="timeline" id="timeline"></ol>
+      <aside class="box sources" aria-live="polite"><h3>Sources</h3><div id="sources"></div></aside>
+    </div>
+  </section>
+
+  <section id="collectifs" hidden><div class="grid" id="orgs"></div></section>
+  <section id="lieux" hidden><div class="grid" id="places"></div></section>
+
+  <section id="temoigner" hidden>
+    <p>Si vous disposez d'informations concernant l'extrême-droite locale, contactez la <strong>Légion Antifasciste Niçoise</strong> par <a href="mailto:legion.afa@proton.me?subject=T%C3%A9moignage%20-%20Ousservatori">mail en cliquant ici</a>. Précisez autant que possible la date et l’heure, le lieu exact et le déroulé des faits. Vous pouvez ajouter des liens vers des sources externes ou joindre des images et vidéos de l'évènement, et si vous souhaitez être recontacté.e, vous pouvez fournir vos coordonnées de messagerie sécurisée (Signal est préféré). Nous ne publierons jamais vos données personnelles et ne communiquerons rien sans votre consentement explicite.</p>
+  </section>
+</main>
+<script src="script.js?v=401"></script>
+</body>
+</html>
