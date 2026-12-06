@@ -18,7 +18,7 @@ const S = {};
   ],
   [
     "hu05",
-    "L’Humanité",
+    "L'Humanité",
     "23/12/2005",
     "https://www.humanite.fr/societe/extreme-droite/a-nice-la-tres-mauvaise-soupe-du-bloc-identitaire",
   ],
@@ -114,7 +114,7 @@ const S = {};
   ],
   [
     "hu26",
-    "L’Humanité",
+    "L'Humanité",
     "25/11/2026",
     "https://www.youtube.com/shorts/PFEU2IQia-s"
   ],
@@ -189,7 +189,7 @@ const EVENTS = [
   {
     d: "2005-12-28",
     t: ["violence"],
-    x: "Distribution de « soupes identitaires » au porc dans le Vieux-Nice et sur le Port par l’association Soulidarietà, proche du Bloc Identitaire, et par les Jeunesses identitaires proches de Philippe Vardon.",
+    x: "Distribution de « soupes identitaires » au porc dans le Vieux-Nice et sur le Port par l'association Soulidarietà, proche du Bloc Identitaire, et par les Jeunesses identitaires proches de Philippe Vardon.",
     s: ["lm05", "hu05"],
     media: [],
   },
@@ -224,35 +224,35 @@ const EVENTS = [
   {
     d: "2021-11-27",
     t: ["violence"],
-    x: "Une dizaine de membres du groupuscule Zoulou Nice agressent de jeunes communistes devant Nicétoile, en marge d’une manifestation NousToutes contre les violences faites aux femmes.",
+    x: "Une dizaine de membres du groupuscule Zoulou Nice agressent de jeunes communistes devant Nicétoile, en marge d'une manifestation NousToutes contre les violences faites aux femmes.",
     s: ["nm21"],
     media: [],
   },
   {
     d: "2023-02-24",
     t: ["violence"],
-    x: "Aquila Popularis, créé par d’anciens Zoulous, participe à un fight club clandestin aux arènes de Cimiez. On y voit des tatouages nazis et des t-shirts « Defend Nissa », calqués sur le slogan « Defend Europe » de Génération Identitaire.",
+    x: "Aquila Popularis, créé par d'anciens Zoulous, participe à un fight club clandestin aux arènes de Cimiez. On y voit des tatouages nazis et des t-shirts « Defend Nissa », calqués sur le slogan « Defend Europe » de Génération Identitaire.",
     s: ["nm23a"],
     media: [],
   },
   {
     d: "2023-03-28",
     t: ["violence"],
-    x: "Affrontement violent lors d’une tentative de déblocage du campus Carlone par des militants d’UNI, de Génération Z et d’anciens Zoulous. Marvin M. est l’un des agresseurs identifiés.",
+    x: "Affrontement violent lors d'une tentative de déblocage du campus Carlone par des militants d'UNI, de Génération Z et d'anciens Zoulous. Marvin M. est l'un des agresseurs identifiés.",
     s: ["nm23b"],
     media: [],
   },
   {
     d: "2025-12-13",
     t: ["violence"],
-    x: "Agression de cinq jeunes hommes racisés par une quinzaine d’individus, à la suite de la soirée des trois ans d’Aquila Popularis.",
+    x: "Agression de cinq jeunes hommes racisés par une quinzaine d'individus, à la suite de la soirée des trois ans d'Aquila Popularis.",
     s: ["nm25c"],
     media: [],
   },
   {
     d: "2026-02-01",
     t: ["violence"],
-    x: "Agression raciste d’un homme par un petit groupe dans le Vieux-Nice. Paul P. sera identifié comme l’un des agresseurs.",
+    x: "Agression raciste d'un homme par un petit groupe dans le Vieux-Nice. Paul P. sera identifié comme l'un des agresseurs.",
     s: ["nm26a"],
     media: [],
   },
@@ -279,7 +279,7 @@ const EVENTS = [
   {
     d: "2026-03-23",
     t: ["violence"],
-    x: "Deux jeunes manifestant.e.s sont agressés par une dizaine d’individus près de la place Saint-François, après un rassemblement contre l’extrême droite, au lendemain de l’élection d’Éric Ciotti. Seconde agression plus tard dans la soirée au Subway du boulevard Jean-Jaurès, par un petit groupe. Les victimes disent avoir reconnu Paul P. dans les environs, un couteau sur lui.",
+    x: "Deux jeunes manifestant.e.s sont agressés par une dizaine d'individus près de la place Saint-François, après un rassemblement contre l'extrême droite, au lendemain de l'élection d'Éric Ciotti. Seconde agression plus tard dans la soirée au Subway du boulevard Jean-Jaurès, par un petit groupe. Les victimes disent avoir reconnu Paul P. dans les environs, un couteau sur lui.",
     s: ["mou28"],
     media: [
       {
@@ -291,7 +291,7 @@ const EVENTS = [
   {
     d: "2026-05-01",
     t: ["administratif"],
-    x: "Manifestation en l’honneur de Jeanne d’Arc organisée par Aquila Popularis autour de la statue équestre, filmée par Nice Matin.",
+    x: "Manifestation en l'honneur de Jeanne d'Arc organisée par Aquila Popularis autour de la statue équestre, filmée par Nice Matin.",
     s: ["nm25a"],
     media: [],
   },
@@ -305,14 +305,14 @@ const EVENTS = [
   {
     d: "2026-07-03",
     t: ["judiciaire"],
-    x: "Paul P. et Marvin M. sont condamnés par le tribunal correctionnel de Nice à 18 mois de prison, dont 9 avec sursis et 9 ferme aménagés sous bracelet électronique. Des stickers et du matériel d’Aquila Popularis, un poing américain, une matraque télescopique, des munitions et des objets nazis ont été retrouvés chez eux.",
+    x: "Paul P. et Marvin M. sont condamnés par le tribunal correctionnel de Nice à 18 mois de prison, dont 9 avec sursis et 9 ferme aménagés sous bracelet électronique. Des stickers et du matériel d'Aquila Popularis, un poing américain, une matraque télescopique, des munitions et des objets nazis ont été retrouvés chez eux.",
     s: ["so26", "nm26b"],
     media: [],
   },
   {
     d: "2026-10-24",
     t: ["violence", "judiciaire"],
-    x: "Attaque de la manifestation contre la vie chère par une centaine de personnes assimilées à l’ultranationalisme. Plusieurs saluts nazis sont filmés par la presse, 11 personnes sont interpellées avec des armes.",
+    x: "Attaque de la manifestation contre la vie chère par une centaine de personnes assimilées à l'ultranationalisme. Plusieurs saluts nazis sont filmés par la presse, 11 personnes sont interpellées avec des armes.",
     s: ["tf26", "hu26", "20m", "med"],
     media: [
       {
@@ -325,7 +325,7 @@ const EVENTS = [
   {
     d: "2026-11-10",
     t: ["violence"],
-    x: "Place du Palais-de-Justice, deux jeunes hommes racisés sont agressés par une quinzaine d’individus : l’un est roué de coups, des insultes racistes sont proférées et des saluts nazis effectués.",
+    x: "Place du Palais-de-Justice, deux jeunes hommes racisés sont agressés par une quinzaine d'individus : l'un est roué de coups, des insultes racistes sont proférées et des saluts nazis effectués.",
     s: ["nm26c"],
     media: [
       {
@@ -338,21 +338,21 @@ const EVENTS = [
   {
     d: "2026-11-11",
     t: ["violence"],
-    x: "Guet-apens tendu par une quinzaine d’hommes à un militant antifasciste sur le boulevard Jean-Baptiste Vérany. Ils le forcent à dire « Nice est nationaliste, Nice est fasciste » et à faire un salut nazi dans une vidéo publiée par Gruppa Nissarda sur Instagram.",
+    x: "Guet-apens tendu par une quinzaine d'hommes à un militant antifasciste sur le boulevard Jean-Baptiste Vérany. Ils le forcent à dire « Nice est nationaliste, Nice est fasciste » et à faire un salut nazi dans une vidéo publiée par Gruppa Nissarda sur Instagram.",
     s: ["casu"],
     media: [],
   },
   {
     d: "2026-11-14",
     t: ["violence"],
-    x: "Attaque de 4 personnes racisées par une dizaine d'hommes sur la terrase du bar l'Akathor, sur le cours Saleya, à coups de chaises.",
+    x: "Attaque de 4 personnes racisées par une dizaine d'hommes sur la terrasse du bar l'Akathor, sur le cours Saleya, à coups de chaises.",
     s: ["nr14"],
     media: [],
   },
   {
     d: "2026-11-27",
     t: ["violence"],
-    x: "Agression d'un militant antifasciste mineur près du Novotel du Palais des Expositions, en réponse à des vidéos qu’il avait diffusées à visage découvert sur TikTok.",
+    x: "Agression d'un militant antifasciste mineur près du Novotel du Palais des Expositions, en réponse à des vidéos qu'il avait diffusées à visage découvert sur TikTok.",
     s: ["temo"],
     media: [],
   },
@@ -366,7 +366,7 @@ const EVENTS = [
   {
     d: "2026-11-28",
     t: ["menaces"],
-    x: "Intimidation du centre LGBTQIA+ près de l’avenue de la République, à la suite d’une conférence d’Aquila Popularis ayant invité Tenesoun.",
+    x: "Intimidation du centre LGBTQIA+ près de l'avenue de la République, à la suite d'une conférence d'Aquila Popularis ayant invité Tenesoun.",
     s: ["libLGBT", "nmLGBT"],
     media: [],
   },
@@ -429,39 +429,39 @@ const ORGS = [
   ],
   [
     "Génération Identitaire",
-    "Groupe d'actions contre l’immigration dans les Alpes et à la frontière italienne, dissous le 3 mars 2021.",
-    "generation-identitaire.jpg",
+    "Groupe d'actions contre l'immigration dans les Alpes et à la frontière italienne, dissous le 3 mars 2021.",
+    "generation-identitaire.webp",
   ],
   [
     "Nissa Rebela",
-    "Antenne locale du réseau identitaire dans les années 2000 à 2010, dirigée par Philippe Vardon, issu d’Unité radicale (dissoute en 2002).",
+    "Antenne locale du réseau identitaire dans les années 2000 à 2010, dirigée par Philippe Vardon, issu d'Unité radicale (dissoute en 2002).",
     "nissa-rebela.jpg",
   ],
   [
     "Groupe Union Défense (GUD)",
-    "Groupuscule néofasciste national, lié au Comité du 9 Mai. Sa branche jeunesse, l’Union de la jeunesse (UDJ), est active à Nice.",
+    "Groupuscule néofasciste national, lié au Comité du 9 Mai. Sa branche jeunesse, l'Union de la jeunesse (UDJ), est active à Nice.",
     "gud.jpg",
   ],
   [
     "Cocarde Étudiante",
-    "Groupuscule estudantin d’extrême droite implanté dans la région.",
-    "cocarde.jpg",
+    "Groupuscule estudantin d'extrême droite implanté dans la région.",
+    "cocarde.png",
   ],
   [
     "Action Française",
     "Mouvement royaliste national, dont la section locale est rattachée à la Fédération royaliste de Provence.",
     "action-francaise.jpg",
   ],
-  ["UNI", "Syndicat étudiant d’extrême droite, proche de Némésis.", "uni.jpg"],
+  ["UNI", "Syndicat étudiant d'extrême droite, proche de Némésis.", "uni.jpg"],
   ["Génération Z", "Jeunesse soutenant Éric Zemmour.", "generation-z.jpg"],
   [
     "Brigade Sud",
-    "Principal groupe d’ultras de l’OGC Nice (renommé en Populaire Sud après une dissolution). Officiellement apolitique, mais systématiquement associé à l’extrême droite violente.",
-    "brigade-sud.jpg",
+    "Principal groupe d'ultras de l'OGC Nice (renommé en Populaire Sud après une dissolution). Officiellement apolitique, mais systématiquement associé à l'extrême droite violente.",
+    "nice-populaire-sud.webp",
   ],
   [
     "Front National (RN)",
-    "Parti fondé par d’anciens néonazis et Waffen-SS, fortement implanté à Nice. Renommé Rassemblement National en 2018.",
+    "Parti fondé par d'anciens néonazis et Waffen-SS, fortement implanté à Nice. Renommé Rassemblement National en 2018.",
     "fn-rn.jpg",
   ],
   [
@@ -498,8 +498,8 @@ const PLACES = [
     "visitation.jpg",
   ],
   [
-    "Statue de Jeanne d’Arc de Missor",
-    "Devant l’église Sainte-Jeanne-d’Arc. Son esplanade accueille des rassemblements identitaires depuis 2024.",
+    "Statue de Jeanne d'Arc de Missor",
+    "Devant l'église Sainte-Jeanne-d'Arc. Son esplanade accueille des rassemblements identitaires depuis 2024.",
     "jeanne-darc.jpg",
   ],
   [
