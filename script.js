@@ -302,7 +302,7 @@ const EVENTS = [
   {
     d: "2026-03-23",
     t: ["violence"],
-    x: "Deux jeunes manifestant.e.s sont agressés par une dizaine d'individus près de la place Saint-François, après un rassemblement contre l'extrême droite, au lendemain de l'élection d'Éric Ciotti. Seconde agression plus tard dans la soirée au Subway du boulevard Jean-Jaurès, par un petit groupe. Les victimes disent avoir reconnu Paul P. dans les environs, un couteau sur lui.",
+    x: "Deux jeunes manifestant.e.s sont agressés par une dizaine d'individus près de la place Saint-François, après un rassemblement contre l'extrême droite, au lendemain de l'élection d'Éric Ciotti. Seconde agression plus tard dans la soirée au Subway du boulevard Jean-Jaurès, par un petit groupe d'Aquila Popularis. Les victimes disent avoir reconnu Paul P. dans les environs, un couteau sur lui.",
     s: ["mou28", "nm23m", "ac23m", "nm26a"],
     media: [
       {
@@ -389,7 +389,7 @@ const EVENTS = [
   {
     d: "2026-11-28",
     t: ["menaces"],
-    x: "Intimidation du centre LGBTQIA+ près de l'avenue de la République, à la suite d'une conférence d'Aquila Popularis ayant invité Tenesoun.",
+    x: "Intimidation du centre LGBTQIA+ près de l'avenue de la République, à la suite d'une conférence d'Aquila Popularis.",
     s: ["libLGBT", "nmLGBT"],
     media: [],
   },
@@ -424,6 +424,13 @@ const EVENTS = [
     t: ["violence"],
     x: "Agression d'un militant antifasciste seul devant chez lui.",
     s: ["sp1543"],
+    media: [],
+  },
+  {
+    d: "2026-12-06",
+    t: ["menaces"],
+    x: "Doxxing et intimidation de deux militants antifascistes par un compte Instagram et Tiktok se revendiquant d'Aquila Popularis.",
+    s: ["temo"],
     media: [],
   },
 ].sort((a, b) => b.d.localeCompare(a.d));
@@ -551,18 +558,6 @@ const PLACES = [
     "nikaia-gymnasium.jpg",
   ]
 ];
-/* Stickers : [collectif, fichier dans assets/stickers/, légende à compléter] */
-const STICKERS = [
-  ["Aquila Popularis", "aquila-popularis.jpg", ""],
-  ["Zoulous", "zoulous.jpg", ""],
-  ["Gruppa Nissarda", "gruppa-nissarda.jpg", ""],
-  ["Cocarde Étudiante", "cocarde.jpg", ""],
-  ["GUD / UDJ", "gud.jpg", ""],
-  ["Action Française", "action-francaise.jpg", ""],
-  ["Génération Identitaire", "generation-identitaire.jpg", ""],
-  ["Nice Active Club", "nice-active-club.jpg", ""],
-  ["Tenesoun", "tenesoun.jpg", ""],
-];
 
 const $ = (id) => document.getElementById(id);
 const el = (tag, attrs = {}, kids = []) => {
@@ -601,7 +596,7 @@ LOGOS.forEach((l) => {
 /* Chronologie, du plus récent au plus ancien */
 const tl = $("timeline"),
   items = [];
-let lastYear = "";
+let lastYear = `${new Date().getFullYear()}`;
 function showFor(ev, li) {
   items.forEach((i) => i.removeAttribute("aria-current"));
   li.setAttribute("aria-current", "true");
