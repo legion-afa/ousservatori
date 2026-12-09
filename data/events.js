@@ -227,7 +227,7 @@ window.APP_DATA.events = [
   {
     d: "2026-10-17",
     t: ["violence"],
-    x: "Rassemblement d'une trentaine d'invidus masqués rue Pertinax, scandant 'Europe, Jeunesse, Révolution' en faisant des saluts nazis. Plus tard dans l'après-midi, un militant portant un drapeau palestinien est passé à tabac par des membres de ce groupe au coeur de la manifestation, près de l'avenue Jean-Médecin.",
+    x: "Rassemblement d'une trentaine d'invidus masqués rue Pertinax, scandant 'Europe, Jeunesse, Révolution' en faisant des saluts nazis. Plus tard dans l'après-midi, un militant portant un drapeau palestinien est passé à tabac par des membres de ce groupe criant 'Nice Hooligan' au coeur de la manifestation, près de l'avenue Jean-Médecin.",
     s: ["temo"],
     media: [
       {
