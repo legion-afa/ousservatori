@@ -152,10 +152,6 @@ const S = {};
     "Vidéo diffusée en privé par @casuals_france",
   ],
   [
-    "temo",
-    "Témoignage de la victime",
-  ],
-  [
     "nr14",
     "Communiqué de Nice Résistante",
     "04/12/2026",
@@ -196,6 +192,10 @@ const S = {};
     "Street Press",
     "08/02/2022",
     "https://www.streetpress.com/1644259006-club-1543-bistrot-prefere-extreme-droite-nicoise/"
+  ],
+  [
+    "temo",
+    "Témoignage direct à l'Ousservatori"
   ]
 ].forEach(([id, l, d, u]) => {
   const isUrl = (value) =>
@@ -341,7 +341,17 @@ const EVENTS = [
       {
         type: "video",
         src: "assets/media/24oct26.mp4",
-        caption: "Diffusé par Thomas Porte sur Twitter",
+        caption: "Diffusé par Thomas Portes sur Twitter",
+      },
+      {
+        type: "video",
+        src: "assets/media/24oct26-2.mp4",
+        caption: "Diffusé par Burnous Man sur Twitter"
+      },
+      {
+        type: "video",
+        src: "assets/media/24oct26-3.mp4",
+        caption: "Diffusé par Olivier Salerno sur Twitter"
       }
     ],
   },
@@ -433,6 +443,24 @@ const EVENTS = [
     s: ["temo"],
     media: [],
   },
+  {
+    d: "2026-10-17",
+    t: ["violence"],
+    x: "Rassemblement d'une trentaine d'invidus masqués rue Pertinax, scandant 'Europe, Jeunesse, Révolution !' en faisant des saluts nazis. Plus tard dans l'après-midi, passage à tabac par ce groupe d'un militant portant un drapeau palestinien au coeur de la manifestation, sur l'avenue Jean-Médecin.",
+    s: ["temo"],
+    media: [
+      {
+        "type": "video",
+        "src": "assets/media/17oct26.mp4",
+        "caption": "Diffusé par Thomas Portes sur Twitter"
+      },
+      {
+        "type": "image",
+        "src": "assets/media/17oct26.jpg",
+        "caption": "Rassemblement du groupe violent vers 15:20"
+      }
+    ],
+  },
 ].sort((a, b) => b.d.localeCompare(a.d));
 
 /* Collectifs : [nom, description, fichier photo dans assets/collectifs/] */
@@ -449,12 +477,12 @@ const ORGS = [
   ],
 [
     "Gruppa Nissarda",
-    "Groupe ouvertement néonazi violent, menant des ratonnades et des guet-apens. Soupçonné d'être une milice d'Aquila, étant donnée le grand nombre de militants communs.",
+    "Groupe ouvertement néonazi violent, menant des ratonnades et des guet-apens. Très proche d'Aquila, les collectifs partagent un grand nombre de militants.",
     "gruppa-nissarda.png",
   ],
 [
     "Banda Segurana",
-    "Nouveau nom des identitaires Niçois, succédant à Nissa Rebela après 2010.",
+    "Nouveau nom des identitaires Niçois, succédant à Nissa Rebela entre 2010 et environ 2020.",
     "banda-segurana.png"
   ],
   [
@@ -468,9 +496,9 @@ const ORGS = [
     "nissa-rebela.jpg",
   ],
   [
-    "Groupe Union Défense (GUD)",
-    "Groupuscule néofasciste national, lié au Comité du 9 Mai. Sa branche jeunesse, l'Union de la jeunesse (UDJ), est active à Nice.",
-    "gud.jpg",
+    "Union et Défense de la Jeunesse (UDJ)",
+    "Nouveau nom du Groupe Union Défense (GUD), groupuscule fasciste et violent à portée nationale organisant notamment le Comité du 9 Mai, après sa dissolution en 2024.",
+    "udj.jpg",
   ],
   [
     "Cocarde Étudiante",
