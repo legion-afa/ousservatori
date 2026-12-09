@@ -6,7 +6,7 @@
 <title>Ousservatori Antifascista</title>
 <link rel="icon" type="image/png" href="assets/logos/legion.png">
 <link rel="shortcut icon" type="image/png" href="assets/logos/legion.png">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=1008">
 </head>
 <body>
 <header class="top">
@@ -18,7 +18,54 @@
 
 <main>
   <section id="chronologie">
-    <div class="filters" id="filters" role="group" aria-label="Filtrer par période"></div>
+    <div class="filters" id="filters" aria-label="Filtres de chronologie">
+      <fieldset class="filter-group">
+        <legend>Type</legend>
+        <label for="filter-type-trigger">Catégorie d'événement</label>
+        <input type="hidden" id="filter-type" value="">
+        <div class="filter-dropdown" id="filter-type-dropdown">
+          <button class="filter-dropdown-trigger" id="filter-type-trigger" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="filter-type-options">
+            <span class="filter-dropdown-value">Tous les types</span><span aria-hidden="true">▾</span>
+          </button>
+          <div class="filter-dropdown-menu" id="filter-type-options" role="listbox" aria-label="Catégorie d'événement" hidden>
+            <button type="button" role="option" data-value="" aria-selected="true">Tous les types</button>
+            <button type="button" role="option" data-value="violence" aria-selected="false">Violence</button>
+            <button type="button" role="option" data-value="judiciaire" aria-selected="false">Judiciaire</button>
+            <button type="button" role="option" data-value="menaces" aria-selected="false">Menaces</button>
+            <button type="button" role="option" data-value="administratif" aria-selected="false">Administratif</button>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset class="filter-group">
+        <legend>Période</legend>
+        <label for="filter-date-from">Du</label>
+        <input id="filter-date-from" type="date">
+        <label for="filter-date-to">Au</label>
+        <input id="filter-date-to" type="date">
+      </fieldset>
+      <fieldset class="filter-group">
+        <legend>Source</legend>
+        <label for="filter-source-trigger">Type de source</label>
+        <input type="hidden" id="filter-source" value="">
+        <div class="filter-dropdown" id="filter-source-dropdown">
+          <button class="filter-dropdown-trigger" id="filter-source-trigger" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="filter-source-options">
+            <span class="filter-dropdown-value">Toutes les sources</span><span aria-hidden="true">▾</span>
+          </button>
+          <div class="filter-dropdown-menu" id="filter-source-options" role="listbox" aria-label="Type de source" hidden>
+            <button type="button" role="option" data-value="" aria-selected="true">Toutes les sources</button>
+            <button type="button" role="option" data-value="press" aria-selected="false">Presse</button>
+            <button type="button" role="option" data-value="testimony" aria-selected="false">Témoignage</button>
+            <button type="button" role="option" data-value="other" aria-selected="false">Autres</button>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset class="filter-group">
+        <legend>Images</legend>
+        <button id="filter-images" type="button" aria-pressed="false">Avec images</button>
+      </fieldset>
+      <p id="filter-count" role="status" aria-live="polite"></p>
+      <button id="filter-reset" type="button">Réinitialiser les filtres</button>
+    </div>
     <div class="layout">
       <aside class="box media" aria-live="polite"><h3>Photos et vidéos</h3><div id="media"></div></aside>
       <ol class="timeline" id="timeline"></ol>
@@ -44,6 +91,10 @@
 </script>
   </section>
 </main>
-<script src="script.js?v=410"></script>
+<script src="data/sources.js?v=3"></script>
+<script src="data/events.js"></script>
+<script src="data/groups.js"></script>
+<script src="data/places.js"></script>
+<script src="script.js?v=1005"></script>
 </body>
 </html>
