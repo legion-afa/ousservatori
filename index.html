@@ -6,7 +6,7 @@
 <title>Ousservatori Antifascista</title>
 <link rel="icon" type="image/png" href="assets/logos/legion.png">
 <link rel="shortcut icon" type="image/png" href="assets/logos/legion.png">
-<link rel="stylesheet" href="style.css?v=1013">
+<link rel="stylesheet" href="style.css?v=1014">
 </head>
 <body>
 <header class="top">
@@ -42,12 +42,19 @@
           </div>
         </div>
       </fieldset>
-      <fieldset class="filter-group">
-        <legend>Période</legend>
-        <label for="filter-date-from">Du</label>
-        <input id="filter-date-from" type="date">
-        <label for="filter-date-to">Au</label>
-        <input id="filter-date-to" type="date">
+      <fieldset class="filter-group filter-period">
+        <legend>Date de début</legend>
+        <div class="date-filter-pair">
+          <label for="filter-date-from">Du</label>
+          <input id="filter-date-from" type="date">
+        </div>
+      </fieldset>
+      <fieldset class="filter-group filter-period">
+        <legend>Date de fin</legend>
+        <div class="date-filter-pair">
+          <label for="filter-date-to">Au</label>
+          <input id="filter-date-to" type="date">
+        </div>
       </fieldset>
       <fieldset class="filter-group">
         <legend>Source</legend>
@@ -60,7 +67,7 @@
           <div class="filter-dropdown-menu" id="filter-source-options" role="listbox" aria-label="Type de source" hidden>
             <button type="button" role="option" data-value="" aria-selected="true">Toutes les sources</button>
             <button type="button" role="option" data-value="press" aria-selected="false">Presse</button>
-            <button type="button" role="option" data-value="testimony" aria-selected="false">Témoignage</button>
+            <button type="button" role="option" data-value="testimony" aria-selected="false">Témoignages</button>
             <button type="button" role="option" data-value="other" aria-selected="false">Autres</button>
           </div>
         </div>
