@@ -37,6 +37,9 @@ const PRESS_SOURCE_IDS = new Set([
   ["lib2005", "Libération", "04/05/2005", "https://www.liberation.fr/societe/2005/05/04/enquete-sur-la-face-cachee-des-jeunesses-identitaires_518619/"],
   ["sp1543", "Street Press", "08/02/2022", "https://www.streetpress.com/1644259006-club-1543-bistrot-prefere-extreme-droite-nicoise/"],
   ["temo", "Témoignage direct à l'Ousservatori", "", ""],
+  ["nmSpag", "Nice Matin", "16/04/2026", "https://www.nicematin.com/societe/l-ultra-droite-nicoise-prevoit-un-hommage-a-spaggiari-ce-vendredi-l-evenement-fait-un-tolle-10677214"],
+  ["nmAdin", "Nice Matin", "11/11/2026", "https://www.nicematin.com/societe/une-figure-du-neofascisme-italien-invitee-a-nice-la-conference-de-l-ultradroite-cree-de-vives-tensions-10758235"],
+  ["acSpag", "Actu.fr", "17/04/2026", "https://actu.fr/provence-alpes-cote-d-azur/nice_06088/nice-une-soiree-tres-polemique-et-sous-haute-tension-organisee-des-forces-de-police-mobilisees_64149952.html"],
 ].forEach(([id, label, date, url]) => {
   const isUrl = (value) => typeof value === "string" && /^https?:\/\//i.test(value);
   window.APP_DATA.sources[id] = {

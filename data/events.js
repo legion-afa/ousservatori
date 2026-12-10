@@ -239,7 +239,21 @@ window.APP_DATA.events = [
         type: "image",
         src: "assets/media/17oct26.jpg",
         caption: "Rassemblement du groupe violent vers 15:20",
-      },
+      }
     ],
+  },
+  {
+    d: "2026-04-17",
+    t: ["administratif"],
+    x: "Organisation par Aquila Popularis d'une soirée en l'hommage d'Albert Spaggiari, nostalgique du IIIe Reich, braqueur et militant pour l'algérie française à l'Organisation de l'Armée Secrète.",
+    s: ["nmSpag", "acSpag"],
+    media: [],
+  },
+  {
+    d: "2026-11-12",
+    t: ["administratif"],
+    x: "Conférence organisée par Aquila Popularis invitant Gabriele Adinolfi, figure du néofascisme italien et fondateur d'une organisation liée à l'attentat terroriste de 1980.",
+    s: ["nmAdin"],
+    media: [],
   },
 ].sort((a, b) => b.d.localeCompare(a.d));
