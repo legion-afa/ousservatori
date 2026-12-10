@@ -4,7 +4,8 @@ const PRESS_SOURCE_IDS = new Set([
   "lm05", "hu05", "nmv08", "tf14", "nm18", "nm20", "nm21", "nm23a", "nm23b",
   "nm25a", "nm25c", "nm26a", "mou28", "so26", "nm26b", "nm23m", "ac23m",
   "tf26", "hu26", "20m", "med", "nm26c", "libLGBT", "lib2005", "sp1543",
-  "nmLGBT", "nmSpag", "nmAdin", "acSpag", "nmHitler", "fr3Hitler",
+  "nmLGBT", "nmSpag", "nmAdin", "acSpag", "nmHitler", "fr3Hitler", "nm2020",
+  "nmNN1", "nmNN2", "nmNN3",
 ]);
 [
   ["temo", "Témoignage direct à l'Ousservatori", "", ""],
@@ -44,6 +45,11 @@ const PRESS_SOURCE_IDS = new Set([
   ["acSpag", "Actu.fr", "17/04/2026", "https://actu.fr/provence-alpes-cote-d-azur/nice_06088/nice-une-soiree-tres-polemique-et-sous-haute-tension-organisee-des-forces-de-police-mobilisees_64149952.html"],
   ["nmHitler", "Nice Matin", "26/03/2026", "https://www.nicematin.com/faits-divers/un-sticker-neonazi-avec-le-portrait-d-hitler-portant-l-inscription-nice-c-est-l-allemagne-decouvert-dans-le-vieux-nice-10674459"],
   ["fr3Hitler", "France 3", "25/03/2026", "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/portrait-d-hitler-insigne-ss-croix-celtique-des-autocollants-neo-nazis-decouverts-dans-le-vieux-nice-3323711.html"],
+  ["nm2020", "Nice Matin", "20/11/2020", "https://www.nicematin.com/societe/jeunesse/ils-isolent-leurs-victimes-et-tapent-vite-fait-agresse-par-l-ultra-droite-a-nice-il-raconte-leurs-methodes-605586"],
+  ["ca2022", "Communiqué du Collectif Antifasciste", "07/05/2022", "https://ademonice06.com/violences-dextreme-droite-a-nice-toujours/"],
+  ["nmNN1", "Nice Matin", "26/09/2018", "https://www.nicematin.com/faits-divers/ces-neo-nazis-nicois-qui-sevissent-en-toute-impunite-sur-le-web-et-dans-les-rues-de-la-ville-264041"],
+  ["nmNN2", "Nice Matin", "14/03/2019", "https://www.nicematin.com/faits-divers/degradation-d-une-plaque-hommage-aux-deportes-qui-sont-les-neo-nazis-de-nice-nationaliste-305950"],
+  ["nmNN3", "Nice Matin", "26/11/2019", "https://www.nicematin.com/societe/justice/le-groupuscule-neonazi-incitait-a-la-haine-des-juifs-et-des-homosexuels-la-justice-a-tranche-a-nice-434628"],
 ].forEach(([id, label, date, url]) => {
   const isUrl = (value) => typeof value === "string" && /^https?:\/\//i.test(value);
   window.APP_DATA.sources[id] = {

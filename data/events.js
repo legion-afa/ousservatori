@@ -121,7 +121,7 @@ window.APP_DATA.events = [
   {
     d: "2026-10-24",
     t: ["violence", "judiciaire"],
-    x: "Attaque de la manifestation contre la vie chère par une centaine de personnes assimilées à l'ultranationalisme. Plusieurs saluts nazis sont filmés par la presse, 11 personnes sont interpellées avec des armes.",
+    x: "Attaque de la manifestation contre la vie chère par une centaine de personnes assimilées à l'ultranationalisme. Plusieurs saluts nazis sont filmés par la presse, 11 personnes sont interpellées avec des armes. Décision du tribunal le 8 janvier 2027.",
     s: ["tf26", "hu26", "20m", "med"],
     media: [
       {
@@ -211,10 +211,10 @@ window.APP_DATA.events = [
     media: [],
   },
   {
-    d: "2020-09",
+    d: "2020-09-11",
     t: ["violence"],
     x: "Agression d'un militant antifasciste seul devant chez lui.",
-    s: ["sp1543"],
+    s: ["sp1543", "nm2020"],
     media: [],
   },
   {
@@ -261,6 +261,37 @@ window.APP_DATA.events = [
     t: ["administratif"],
     x: "Stickers à l'effigie d'Hitler avec le slogan 'Nice c'est l'Allemagne' collés dans le Vieux-Nice, posés par un militant de la section jeunesse d'Aquila Popularis.",
     s: ["nmHitler", "fr3Hitler", "idd"],
+    media: [
+      {
+        "type": "image",
+        "src": "assets/media/hitler.webp"
+      }
+    ],
+  },
+  {
+    d: "2022-05-01",
+    t: ["violence"],
+    x: "Attaque d'un groupe de 5 militants par un une dizaine de jeunes cagoulés en marge du défilé du 1er mai, près de la place Garibaldi, pour avoir scandé un slogan antifasciste.",
+    s: ["ca2022"],
     media: [],
   },
+  {
+    d: "2019-03-13",
+    t: ["administratif"],
+    x: "Dégradation d'une plaque d'hommage aux déportés juifs au lycée Calmette par Nice Nationaliste.",
+    s: ["nmNN2"],
+    media: [
+      {
+        "type": "image",
+        "src": "assets/media/13mars2019.jpg"
+      }
+    ],
+  },
+  {
+    d: "2019-09",
+    t: ["judiciaire"],
+    x: "Comparution devant le tribunal correctionnel de 8 membres présumés de Nice Nationaliste pour provocation à la haine ou à la violence, apologie de crime contre l'humanité et apologie du terrorisme, relaxés pour la majorité sur des motifs de forme malgré deux condamnations pour des infractions de droit commun.",
+    s: ["nmNN3"],
+    media: [],
+  }
 ].sort((a, b) => b.d.localeCompare(a.d));
