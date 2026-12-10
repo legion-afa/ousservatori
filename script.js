@@ -176,7 +176,7 @@ EVENTS.forEach((ev) => {
     "data-testimony": ev.s.includes("temo"),
     "data-has-press-source": ev.s.some((id) => S[id]?.press === true),
     "data-has-images": ev.media.length >= 1,
-    "data-has-other-source": ev.s.some((id) => S[id]?.press === false && id !== "temo"),
+    "data-has-other-source": ev.s.every((id) => S[id]?.press === false && id !== "temo"),
     "data-event-index": EVENTS.indexOf(ev),
   }, [
     dateRow,

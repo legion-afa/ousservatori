@@ -4,8 +4,11 @@ const PRESS_SOURCE_IDS = new Set([
   "lm05", "hu05", "nmv08", "tf14", "nm18", "nm20", "nm21", "nm23a", "nm23b",
   "nm25a", "nm25c", "nm26a", "mou28", "so26", "nm26b", "nm23m", "ac23m",
   "tf26", "hu26", "20m", "med", "nm26c", "libLGBT", "lib2005", "sp1543",
+  "nmLGBT", "nmSpag", "nmAdin", "acSpag", "nmHitler", "fr3Hitler",
 ]);
 [
+  ["temo", "Témoignage direct à l'Ousservatori", "", ""],
+  ["idd", "Identification par l'Ousservatori", "", ""],
   ["lm05", "Le Monde", "30/12/2005", "https://www.lemonde.fr/societe/article/2005/12/30/une-soupe-au-porc-pour-les-sans-abri-cree-la-polemique-a-nice_725765_3224.html"],
   ["hu05", "L'Humanité", "23/12/2005", "https://www.humanite.fr/societe/extreme-droite/a-nice-la-tres-mauvaise-soupe-du-bloc-identitaire"],
   ["nmv08", "Nice MaVille", "23/03/2008", "https://nice.maville.com/actu/actudet_--Nice-Rixe-huit-mois-avec-sursis-pour-le-sympathisant-FN-tres-bien-arme_loc-587726_actu.Htm"],
@@ -36,10 +39,11 @@ const PRESS_SOURCE_IDS = new Set([
   ["libLGBT", "Libération", "28/11/2026", "https://www.liberation.fr/societe/le-centre-lgbt-de-nice-victime-dintimidations-de-la-part-du-groupuscule-dextreme-droite-aquila-popularis-20261201_S3Q5IH63RVDPHGCCV22ZOONNME/"],
   ["lib2005", "Libération", "04/05/2005", "https://www.liberation.fr/societe/2005/05/04/enquete-sur-la-face-cachee-des-jeunesses-identitaires_518619/"],
   ["sp1543", "Street Press", "08/02/2022", "https://www.streetpress.com/1644259006-club-1543-bistrot-prefere-extreme-droite-nicoise/"],
-  ["temo", "Témoignage direct à l'Ousservatori", "", ""],
   ["nmSpag", "Nice Matin", "16/04/2026", "https://www.nicematin.com/societe/l-ultra-droite-nicoise-prevoit-un-hommage-a-spaggiari-ce-vendredi-l-evenement-fait-un-tolle-10677214"],
   ["nmAdin", "Nice Matin", "11/11/2026", "https://www.nicematin.com/societe/une-figure-du-neofascisme-italien-invitee-a-nice-la-conference-de-l-ultradroite-cree-de-vives-tensions-10758235"],
   ["acSpag", "Actu.fr", "17/04/2026", "https://actu.fr/provence-alpes-cote-d-azur/nice_06088/nice-une-soiree-tres-polemique-et-sous-haute-tension-organisee-des-forces-de-police-mobilisees_64149952.html"],
+  ["nmHitler", "Nice Matin", "26/03/2026", "https://www.nicematin.com/faits-divers/un-sticker-neonazi-avec-le-portrait-d-hitler-portant-l-inscription-nice-c-est-l-allemagne-decouvert-dans-le-vieux-nice-10674459"],
+  ["fr3Hitler", "France 3", "25/03/2026", "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/portrait-d-hitler-insigne-ss-croix-celtique-des-autocollants-neo-nazis-decouverts-dans-le-vieux-nice-3323711.html"],
 ].forEach(([id, label, date, url]) => {
   const isUrl = (value) => typeof value === "string" && /^https?:\/\//i.test(value);
   window.APP_DATA.sources[id] = {

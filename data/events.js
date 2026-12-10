@@ -73,7 +73,7 @@ window.APP_DATA.events = [
   {
     d: "2026-02-05",
     t: ["violence"],
-    x: "Des étudiants qui tractaient sur le campus Carlone pendant les élections étudiantes sont attaqués par un groupe de la Cocarde Étudiante.",
+    x: "Attaque d'étudiants qui tractaient sur le campus Carlone pendant les élections étudiantes par la Cocarde Étudiante.",
     s: ["na01"],
     media: [],
   },
@@ -254,6 +254,13 @@ window.APP_DATA.events = [
     t: ["administratif"],
     x: "Conférence organisée par Aquila Popularis invitant Gabriele Adinolfi, figure du néofascisme italien et fondateur d'une organisation liée à l'attentat terroriste de 1980.",
     s: ["nmAdin"],
+    media: [],
+  },
+  {
+    d: "2026-03",
+    t: ["administratif"],
+    x: "Stickers à l'effigie d'Hitler avec le slogan 'Nice c'est l'Allemagne' collés dans le Vieux-Nice, posés par un militant de la section jeunesse d'Aquila Popularis.",
+    s: ["nmHitler", "fr3Hitler", "idd"],
     media: [],
   },
 ].sort((a, b) => b.d.localeCompare(a.d));
