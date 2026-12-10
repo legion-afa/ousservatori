@@ -1,13 +1,13 @@
 window.APP_DATA = window.APP_DATA || {};
 window.APP_DATA.groups = [
-  ["Zoulous Nice", "Groupe nationaliste-révolutionnaire et néonazi violent : dégradations, tags nazis et attaques entre 2020 et 2022.", "zoulous.jpg"],
+  ["Zoulous Nice", "Groupe nationaliste-révolutionnaire et néonazi violent, auteur de dégradations, tags nazis et attaques en commandos entre 2020 et 2022.", "zoulous.jpg"],
   ["Aquila Popularis", "Collectif nationaliste-révolutionnaire (conférences, banquets, rassemblements) violent et ouvertement raciste. Constitué en partie d'anciens Zoulous.", "aquila-popularis.jpg"],
   ["Gruppa Nissarda", "Groupe ouvertement néonazi violent, menant des ratonnades et des guet-apens. Très proche d'Aquila, les collectifs partagent un grand nombre de militants.", "gruppa-nissarda.png"],
-  ["Union et Défense de la Jeunesse", "Nouveau nom du Groupe Union Défense (GUD), groupuscule fasciste et violent à portée nationale organisant notamment le Comité du 9 Mai, après sa dissolution en 2024.", "udj.jpg"],
-  ["Brigade Sud", "Principal groupe d'ultras de l'OGC Nice (renommé en Populaire Sud après une dissolution). Officiellement apolitique, mais très souvent associé à l'extrême droite violente.", "nice-populaire-sud.webp"],
+  ["Union et Défense de la Jeunesse (UDJ)", "Nouveau nom du Groupe Union Défense (GUD), groupuscule fasciste et violent à portée nationale organisant notamment le Comité du 9 Mai, après sa dissolution en 2024.", "udj.jpg"],
+  ["Brigade Sud (BSN)", "Principal groupe d'ultras de l'OGC Nice (renommé en Populaire Sud après une dissolution). Officiellement apolitique, mais très souvent associé à l'extrême droite violente.", "nice-populaire-sud.webp"],
   ["Front National (RN)", "Parti fondé par d'anciens néonazis et Waffen-SS, fortement implanté à Nice. Renommé Rassemblement National en 2018.", "fn-rn.jpg"],
-  ["Cocarde Étudiante", "Groupuscule estudantin d'extrême droite implanté dans la région.", "cocarde.png"],
-  ["UNI", "Syndicat étudiant d'extrême droite, proche de Némésis.", "uni.jpg"],
+  ["Cocarde Étudiante", "Groupuscule estudantin d'extrême droite implanté dans la région, dont certain membres sont également violents.", "cocarde.png"],
+  ["UNI", "Syndicat étudiant d'extrême droite, proche de Némésis et de la Cocarde.", "uni.jpg"],
   ["Génération Z", "Jeunesse soutenant Éric Zemmour.", "generation-z.jpg"],
   ["Génération Identitaire", "Groupe d'actions contre l'immigration dans les Alpes et à la frontière italienne, dissous le 3 mars 2021.", "generation-identitaire.webp"],
   ["Banda Segurana", "Nouveau nom des identitaires Niçois, succédant à Nissa Rebela entre 2010 et environ 2020.", "banda-segurana.png"],
