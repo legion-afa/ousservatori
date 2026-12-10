@@ -6,7 +6,7 @@
 <title>Ousservatori Antifascista</title>
 <link rel="icon" type="image/png" href="assets/logos/legion.png">
 <link rel="shortcut icon" type="image/png" href="assets/logos/legion.png">
-<link rel="stylesheet" href="style.css?v=1014">
+<link rel="stylesheet" href="style.css?v=1019">
 </head>
 <body>
 <header class="top">
@@ -80,9 +80,11 @@
       <button id="filter-reset" type="button">Réinitialiser les filtres</button>
     </div>
     <div class="layout">
-      <aside class="box media" aria-live="polite"><h3>Photos et vidéos</h3><div id="media"></div></aside>
+      <div class="event-details" id="event-details" data-active-panel="both" data-has-media="false" data-has-sources="false">
+        <aside class="box media" id="media-panel" aria-label="Photos et vidéos"><h3>Photos et vidéos</h3><div id="media"></div></aside>
+        <aside class="box sources" id="sources-panel" aria-label="Sources"><h3>Sources</h3><div id="sources"></div></aside>
+      </div>
       <ol class="timeline" id="timeline"></ol>
-      <aside class="box sources" aria-live="polite"><h3>Sources</h3><div id="sources"></div></aside>
     </div>
   </section>
 
@@ -104,10 +106,10 @@
 </script>
   </section>
 </main>
-<script src="data/sources.js?v=3"></script>
-<script src="data/events.js"></script>
+<script src="data/sources.js?v=4"></script>
+<script src="data/events.js?v=3"></script>
 <script src="data/groups.js"></script>
 <script src="data/places.js"></script>
-<script src="script.js?v=1006"></script>
+<script src="script.js?v=1021"></script>
 </body>
 </html>

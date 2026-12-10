@@ -49,10 +49,44 @@ LOGOS.forEach((l) => {
 /* Chronologie, du plus récent au plus ancien */
 const tl = $("timeline"),
   items = [];
+const eventDetails = $("event-details");
+const detailsLayout = eventDetails.parentElement;
+const detailsEntry = el("li", { class: "mobile-details-entry", "aria-label": "Médias et sources de l’événement sélectionné" });
 let lastYear = `${new Date().getFullYear()}`;
-function showFor(ev, li) {
+
+function placeDetailsAboveEvent(li) {
+  if (!window.matchMedia("(max-width: 700px)").matches) return;
+  const hasMedia = eventDetails.dataset.hasMedia === "true";
+  const hasSources = eventDetails.dataset.hasSources === "true";
+  if (!hasMedia && !hasSources) {
+    if (detailsEntry.contains(eventDetails)) {
+      detailsLayout.insertBefore(eventDetails, tl);
+      detailsEntry.remove();
+    }
+    return;
+  }
+  setDetailsPanel("both");
+  li.before(detailsEntry);
+  detailsEntry.append(eventDetails);
+  requestAnimationFrame(() => detailsEntry.scrollIntoView({ behavior: "smooth", block: "start" }));
+}
+
+function restoreDetailsPosition() {
+  if (window.matchMedia("(max-width: 700px)").matches) return;
+  if (eventDetails.parentElement !== detailsLayout) {
+    detailsLayout.insertBefore(eventDetails, tl);
+    detailsEntry.remove();
+    setDetailsPanel("media");
+  }
+}
+
+window.addEventListener("resize", restoreDetailsPosition);
+
+function showFor(ev, li, revealDetails = false) {
   items.forEach((i) => i.removeAttribute("aria-current"));
   li.setAttribute("aria-current", "true");
+  eventDetails.dataset.hasMedia = String(ev.media.length > 0);
+  eventDetails.dataset.hasSources = String(ev.s.length > 0);
   const m = $("media");
   m.replaceChildren();
   if (!ev.media.length)
@@ -84,25 +118,40 @@ function showFor(ev, li) {
         text: "Pas de source publique listée pour cet événement.",
       }),
     );
-    return;
+  } else {
+    const ul = el("ul");
+    ev.s.forEach((id) => {
+      const s = S[id];
+      const name = s.url
+        ? el("a", {
+            href: s.url,
+            target: "_blank",
+            rel: "noopener noreferrer",
+            text: s.label,
+          })
+        : el("span", { text: s.label });
+      ul.append(
+        el("li", {}, [name, ...(s.date ? [el("small", { text: s.date })] : [])]),
+      );
+    });
+    box.append(ul);
   }
-  const ul = el("ul");
-  ev.s.forEach((id) => {
-    const s = S[id];
-    const name = s.url
-      ? el("a", {
-          href: s.url,
-          target: "_blank",
-          rel: "noopener noreferrer",
-          text: s.label,
-        })
-      : el("span", { text: s.label });
-    ul.append(
-      el("li", {}, [name, ...(s.date ? [el("small", { text: s.date })] : [])]),
-    );
-  });
-  box.append(ul);
+  if (revealDetails) placeDetailsAboveEvent(li);
 }
+
+function clearEventSelection() {
+  items.forEach((item) => item.removeAttribute("aria-current"));
+  eventDetails.dataset.hasMedia = "false";
+  eventDetails.dataset.hasSources = "false";
+  $("media").replaceChildren();
+  $("sources").replaceChildren();
+  if (detailsEntry.contains(eventDetails)) {
+    detailsLayout.insertBefore(eventDetails, tl);
+    detailsEntry.remove();
+    setDetailsPanel("media");
+  }
+}
+
 EVENTS.forEach((ev) => {
   const y = ev.d.slice(0, 4);
   if (y !== lastYear) {
@@ -133,7 +182,10 @@ EVENTS.forEach((ev) => {
     dateRow,
     el("p", { text: ev.x }),
   ]);
-  li.addEventListener("click", () => showFor(ev, li));
+  li.addEventListener("click", () => {
+    if (li.getAttribute("aria-current") === "true") clearEventSelection();
+    else showFor(ev, li, true);
+  });
   li.addEventListener("keydown", (e) => {
     if (e.key === "Enter" || e.key === " ") {
       e.preventDefault();
@@ -193,10 +245,7 @@ function applyFilters() {
     if (selectedItem) selectedItem.removeAttribute("aria-current");
     const nextItem = visibleItems[0];
     if (nextItem) showFor(EVENTS[Number(nextItem.dataset.eventIndex)], nextItem);
-    else {
-      $("media").replaceChildren(el("p", { class: "empty", text: "Aucun événement pour ces filtres." }));
-      $("sources").replaceChildren();
-    }
+    else clearEventSelection();
   }
 }
 
@@ -356,3 +405,7 @@ const sourceDropdown = setupFilterDropdown(sourceFilter, $("filter-source-dropdo
 
 typeDropdown.setValue("");
 sourceDropdown.setValue("");
+
+function setDetailsPanel(panel) {
+  eventDetails.dataset.activePanel = panel;
+}
