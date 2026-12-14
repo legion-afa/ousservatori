@@ -303,6 +303,10 @@ window.APP_DATA.events = [
       {
         "type": "video",
         "src": "assets/media/10dec26.mp4"
+      },
+      {
+        "type": "video",
+        "src": "assets/media/10dec26-2.mp4"
       }
     ],
   }
