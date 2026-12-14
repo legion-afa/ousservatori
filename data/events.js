@@ -297,7 +297,7 @@ window.APP_DATA.events = [
   {
     d: "2026-12-10",
     t: ["violence", "judiciaire"],
-    x: "Guet-apens au Quartier du Poulpe à l'occasion de la venue du député LFI Thomas Portes : un militant d'extrême droite a simulé son agression par son propre groupe, armé, pour attirer une dizaine de militants antifascistes dans une rixe. Onze interpellations ont été effectuées, dont 9 militants d'extrême droite.",
+    x: "Guet-apens au Quartier du Poulpe à l'occasion de la venue du député LFI Thomas Portes : un militant d'extrême droite a simulé son agression par son propre groupe, armé, pour attirer une dizaine de militants antifascistes dans une rixe. Onze interpellés, dont 9 d'extrême droite. Les téléphones ont été saisis pour enquête et les domiciles perquisitionnés.",
     s: ["nmRixe", "fr3QDP", "temo"],
     media: [
       {
