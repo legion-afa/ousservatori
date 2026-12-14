@@ -293,5 +293,17 @@ window.APP_DATA.events = [
     x: "Comparution devant le tribunal correctionnel de 8 membres présumés de Nice Nationaliste pour provocation à la haine ou à la violence, apologie de crime contre l'humanité et apologie du terrorisme, relaxés pour la majorité sur des motifs de forme malgré deux condamnations pour des infractions de droit commun.",
     s: ["nmNN3"],
     media: [],
+  },
+  {
+    d: "2026-12-10",
+    t: ["violence", "judiciaire"],
+    x: "Guet-apens au Quartier du Poulpe à l'occasion de la venue du député LFI Thomas Portes : un militant d'extrême droite a simulé son agression par son propre groupe, armé, pour attirer une dizaine de militants antifascistes dans une rixe. Onze interpellations ont été effectuées, dont 9 militants d'extrême droite.",
+    s: ["nmRixe", "fr3QDP", "temo"],
+    media: [
+      {
+        "type": "video",
+        "src": "assets/media/10dec26.mp4"
+      }
+    ],
   }
 ].sort((a, b) => b.d.localeCompare(a.d));

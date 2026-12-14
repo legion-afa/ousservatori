@@ -50,6 +50,8 @@ const PRESS_SOURCE_IDS = new Set([
   ["nmNN1", "Nice Matin", "26/09/2018", "https://www.nicematin.com/faits-divers/ces-neo-nazis-nicois-qui-sevissent-en-toute-impunite-sur-le-web-et-dans-les-rues-de-la-ville-264041"],
   ["nmNN2", "Nice Matin", "14/03/2019", "https://www.nicematin.com/faits-divers/degradation-d-une-plaque-hommage-aux-deportes-qui-sont-les-neo-nazis-de-nice-nationaliste-305950"],
   ["nmNN3", "Nice Matin", "26/11/2019", "https://www.nicematin.com/societe/justice/le-groupuscule-neonazi-incitait-a-la-haine-des-juifs-et-des-homosexuels-la-justice-a-tranche-a-nice-434628"],
+  ["nmRixe", "Nice Matin", "10/12/2026", "https://www.nicematin.com/faits-divers/rixe-sur-les-voies-du-tram-a-nice-entre-groupuscule-d-ultra-droite-et-antifas-en-marge-de-la-venue-du-depute-lfi-thomas-portes-10774277"],
+  ["fr3QDP", "France 3", "11/12/2026", "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/affrontements-entre-extreme-droite-et-antifascistes-en-marge-de-la-venue-d-un-depute-lfi-a-nice-neuf-personnes-interpellees-aucun-blesse-3464462.html"],
 ].forEach(([id, label, date, url]) => {
   const isUrl = (value) => typeof value === "string" && /^https?:\/\//i.test(value);
   window.APP_DATA.sources[id] = {
