@@ -164,9 +164,18 @@ window.APP_DATA.events = [
   {
     d: "2026-11-14",
     t: ["violence"],
-    x: "Attaque de 4 personnes racisées par une dizaine d'hommes sur la terrasse du bar l'Akathor, sur le cours Saleya, à coups de chaises.",
-    s: ["nr14"],
-    media: [],
+    x: "Attaque de 4 personnes racisées par une dizaine d'hommes sur la terrasse du bar l'Akathor, sur le cours Saleya, à coups de chaises vers minuit.",
+    s: ["nr14", "temo"],
+    media: [
+      {
+        "type": "video",
+        "src": "assets/media/14nov26.mp4"
+      },
+      {
+        "type": "video",
+        "src": "assets/media/14nov26-2.mp4"
+      }
+    ],
   },
   {
     d: "2026-11-27",
