@@ -318,5 +318,12 @@ window.APP_DATA.events = [
         "src": "assets/media/10dec26-2.mp4"
       }
     ],
+  },
+  {
+    d: "2026-12-26",
+    t: ["violence"],
+    x: "Attaque d'un groupe de 4 personnes à coups de chaises devant l'épicerie de la rue du Marché par une douzaine de militants d'extrême droite effectuant des saluts nazis.",
+    s: ["temo"],
+    media: [],
   }
 ].sort((a, b) => b.d.localeCompare(a.d));
