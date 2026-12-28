@@ -5,14 +5,14 @@ const PRESS_SOURCE_IDS = new Set([
   "nm25a", "nm25c", "nm26a", "mou28", "so26", "nm26b", "nm23m", "ac23m",
   "tf26", "hu26", "20m", "med", "nm26c", "libLGBT", "lib2005", "sp1543",
   "nmLGBT", "nmSpag", "nmAdin", "acSpag", "nmHitler", "fr3Hitler", "nm2020",
-  "nmNN1", "nmNN2", "nmNN3",
+  "nmNN1", "nmNN2", "nmNN3", "nmRixe", "fr3QDP",
 ]);
 const TESTIMONY_SOURCE_IDS = new Set([
-  "temo-6", "temo-7", "temo-8", "temo-9",
+  "temo", "temo-6", "temo-7", "temo-8", "temo-9",
 ]);
 
 [
-  ["temo", "Témoignage direct non public", "", ""],
+  ["temo", "Témoignage non public", "", ""],
   ["temo-6", "Témoignage public n°6", "", "#temo-6"],
   ["temo-7", "Témoignage public n°7", "", "#temo-7"],
   ["temo-8", "Témoignage public n°8", "", "#temo-8"],

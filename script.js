@@ -15,6 +15,8 @@ const {
   places: PLACES,
   testimonies: TESTIMONIES,
 } = window.APP_DATA;
+const TESTIMONY_BY_ID = new Map(TESTIMONIES.map((testimony) => [testimony.id, testimony]));
+const isVerified = (id) => id === "temo" || TESTIMONY_BY_ID.get(id)?.verif === true;
 
 const $ = (id) => document.getElementById(id);
 const el = (tag, attrs = {}, kids = []) => {
@@ -246,7 +248,12 @@ $("lightbox-close").addEventListener("click", () => lightbox.close());
 
 function renderSource(id) {
   const source = SOURCES[id];
-  const content = [el("span", { text: source.label }), ...(source.date ? [el("small", { text: source.date })] : [])];
+  const name = el("span", { class: "source-name" }, [
+    el("span", { class: "source-label", text: source.label }),
+    ...(source.press ? [el("span", { class: "source-badge", text: "Presse" })] : []),
+    ...(isVerified(id) ? [el("span", { class: "source-badge badge-verified", text: "Vérifié" })] : []),
+  ]);
+  const content = [name, ...(source.date ? [el("small", { text: source.date })] : [])];
   if (!source.url) return el("li", {}, [el("span", {}, content)]);
   const external = source.url.startsWith("#") ? {} : { target: "_blank", rel: "noopener noreferrer" };
   return el("li", {}, [el("a", { href: source.url, ...external }, content)]);
@@ -313,10 +320,12 @@ const imagesFilter = $("filter-images");
 const filterToggle = $("filter-toggle");
 let activeType = "";
 
+/* « Autres » : événements sans aucune source de presse ni témoignage. */
+const hasSource = (ev, kind) => ev.s.some((id) => SOURCES[id]?.[kind] === true);
 const SOURCE_TESTS = {
-  press: (source) => source?.press === true,
-  testimony: (source) => source?.testimony === true,
-  other: (source) => source?.press === false && source?.testimony !== true,
+  press: (ev) => hasSource(ev, "press"),
+  testimony: (ev) => hasSource(ev, "testimony"),
+  other: (ev) => !hasSource(ev, "press") && !hasSource(ev, "testimony"),
 };
 
 function applyFilters() {
@@ -328,7 +337,7 @@ function applyFilters() {
       (!activeType || ev.t.includes(activeType)) &&
       (!dateFrom.value || bounds.end >= dateFrom.value) &&
       (!dateTo.value || bounds.start <= dateTo.value) &&
-      (!sourceTest || ev.s.some((id) => sourceTest(SOURCES[id]))) &&
+      (!sourceTest || sourceTest(ev)) &&
       (!withImages || ev.media.length > 0)
     );
   });
@@ -393,7 +402,6 @@ function loadForm() {
 
 /* ---------- Pages ---------- */
 const PAGES = { chronologie: "Chronologie", collectifs: "Collectifs", lieux: "Lieux", temoigner: "Témoigner" };
-const TESTIMONY_BY_ID = new Map(TESTIMONIES.map((testimony) => [testimony.id, testimony]));
 let currentPage = null;
 let timelineScroll = 0;
 
