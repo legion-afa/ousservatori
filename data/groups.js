@@ -16,5 +16,5 @@ window.APP_DATA.groups = [
   ["Nissa Rebela", "Antenne locale du réseau identitaire dans les années 2000 à 2010, dirigée par Philippe Vardon, issu d'Unité radicale (dissoute en 2002).", "nissa-rebela.jpg"],
   ["Action Française", "Mouvement royaliste national, dont la section locale est rattachée à la Fédération royaliste de Provence.", "action-francaise.jpg"],
   ["Nice Active Club", "Fight club suprémaciste blanc.", "nice-active-club.jpg"],
-  ["Nice Nationaliste", "Groupe néonazi et homophobe Niçois, actif 2018-2019 et proche de la pensée d'Yvan Benedetti.", "nice-nationaliste.jpg"],
+  ["Nice Nationaliste", "Groupe néonazi et homophobe Niçois, actif dans les années 2018-2019 et proche de la pensée d'Yvan Benedetti.", "nice-nationaliste.jpg"],
 ];

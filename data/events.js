@@ -158,7 +158,7 @@ window.APP_DATA.events = [
     d: "2026-11-11",
     t: ["violence"],
     x: "Guet-apens tendu par une quinzaine d'hommes à un militant antifasciste sur le boulevard Jean-Baptiste Vérany. Ils le forcent à dire « Nice est nationaliste, Nice est fasciste » et à faire un salut nazi dans une vidéo publiée par Gruppa Nissarda sur Instagram.",
-    s: ["casu"],
+    s: ["temo"],
     media: [],
   },
   {
