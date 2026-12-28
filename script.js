@@ -15,6 +15,7 @@ const EVENTS = window.APP_DATA.events;
 
 const ORGS = window.APP_DATA.groups;
 const PLACES = window.APP_DATA.places;
+const TESTIMONIES = window.APP_DATA.testimonies;
 
 const $ = (id) => document.getElementById(id);
 const el = (tag, attrs = {}, kids = []) => {
@@ -122,11 +123,11 @@ function showFor(ev, li, revealDetails = false) {
     const ul = el("ul");
     ev.s.forEach((id) => {
       const s = S[id];
+      const internalLink = s.url.startsWith("#");
       const name = s.url
         ? el("a", {
             href: s.url,
-            target: "_blank",
-            rel: "noopener noreferrer",
+        ...(internalLink ? {} : { target: "_blank", rel: "noopener noreferrer" }),
             text: s.label,
           })
         : el("span", { text: s.label });
@@ -173,10 +174,10 @@ EVENTS.forEach((ev) => {
     "data-tags": ev.t.join(" "),
     "data-date-start": dateBounds.start,
     "data-date-end": dateBounds.end,
-    "data-testimony": ev.s.includes("temo"),
+    "data-testimony": ev.s.some((id) => S[id]?.testimony === true),
     "data-has-press-source": ev.s.some((id) => S[id]?.press === true),
     "data-has-images": ev.media.length >= 1,
-    "data-has-other-source": ev.s.every((id) => S[id]?.press === false && id !== "temo"),
+    "data-has-other-source": ev.s.some((id) => S[id]?.press === false && S[id]?.testimony !== true),
     "data-event-index": EVENTS.indexOf(ev),
   }, [
     dateRow,
@@ -273,10 +274,40 @@ const PAGE_IDS = [
   "lieux",
   "chronologie",
   "temoigner",
+  "testimony-page",
 ];
+const TESTIMONY_BY_ID = new Map(TESTIMONIES.map((testimony) => [testimony.id, testimony]));
+
+function renderTestimonyPage(testimony) {
+  const content = $("testimony-content");
+  content.replaceChildren(
+    el("h2", { class: "testimony-title", text: `Témoignage public n°${testimony.id.slice("temo-".length)}` }),
+    el("p", {
+      class: `testimony-verification ${testimony.verif === true ? "is-verified" : "is-unverified"}`,
+      text: testimony.verif === true
+        ? "Vérifié formellement par l’équipe de l’Ousservatori"
+        : "Témoignage non vérifié à prendre avec précaution",
+    }),
+    el("p", { class: "testimony-text", text: testimony.text }),
+  );
+  testimony.media.forEach((media) => {
+    const image = el("img", {
+      class: "testimony-image",
+      src: media.src,
+      alt: media.caption || `Image du témoignage ${testimony.id}`,
+      loading: "lazy",
+    });
+    content.append(el("figure", { class: "testimony-media" }, [
+      image,
+      ...(media.caption ? [el("figcaption", { text: media.caption })] : []),
+    ]));
+  });
+}
 
 function showPage(id) {
-  const activeId = PAGE_IDS.includes(id) ? id : "chronologie";
+  const testimony = TESTIMONY_BY_ID.get(id);
+  const activeId = testimony ? "testimony-page" : PAGE_IDS.includes(id) ? id : "chronologie";
+  if (testimony) renderTestimonyPage(testimony);
   PAGE_IDS.forEach((pageId) => {
     const section = $(pageId);
     const active = pageId === activeId;
@@ -291,16 +322,18 @@ function showPage(id) {
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
-document.querySelectorAll('nav a[href^="#"]').forEach((link) => {
-  link.addEventListener("click", (e) => {
-    e.preventDefault();
-    const id = link.hash.slice(1);
-    history.pushState(null, "", `#${id}`);
-    showPage(id);
-  });
+document.addEventListener("click", (event) => {
+  const link = event.target.closest('a[href^="#"]');
+  if (!link) return;
+  const id = link.hash.slice(1);
+  if (!PAGE_IDS.includes(id) && !TESTIMONY_BY_ID.has(id)) return;
+  event.preventDefault();
+  history.pushState(null, "", `#${id}`);
+  showPage(id);
 });
 
 window.addEventListener("popstate", () => showPage(location.hash.slice(1)));
+window.addEventListener("hashchange", () => showPage(location.hash.slice(1)));
 showPage(location.hash.slice(1));
 
 /* Rendu des collectifs, lieux et stickers */
