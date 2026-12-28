@@ -2,118 +2,130 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ousservatori Antifascista</title>
+<meta name="description" content="Chronologie, collectifs et lieux de l'extrême droite violente à Nice, documentés par l'Ousservatori Antifascista.">
+<meta name="theme-color" content="#000000">
 <link rel="icon" type="image/png" href="assets/logos/legion.png">
-<link rel="shortcut icon" type="image/png" href="assets/logos/legion.png">
-<link rel="stylesheet" href="style.css?v=1023">
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=2005">
 </head>
 <body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
 <header class="top">
-  <div class="topbar">
-    <div class="brand-cluster">
-      <a class="brand" href="#chronologie" aria-label="Ousservatori, accueil">
-        <h1>Ousservatori</h1>
-        <h1>Antifascista</h1>
-      </a>
-      <div class="logos" id="logos" aria-label="Logos des collectifs éditeurs et soutiens"></div>
-    </div>
-    <nav aria-label="Navigation principale"><a href="#chronologie">Chronologie</a><a href="#collectifs">Collectifs</a><a href="#lieux">Lieux</a><a href="#temoigner">Témoigner</a></nav>
-  </div>
+  <a class="brand" href="#chronologie" aria-label="Ousservatori Antifascista, accueil">
+    <img src="assets/logos/legion.png" alt="" width="44" height="44">
+    <span>Ousservatori<br>Antifascista</span>
+  </a>
+  <nav aria-label="Navigation principale">
+    <a href="#chronologie">Chronologie</a>
+    <a href="#collectifs">Collectifs</a>
+    <a href="#lieux">Lieux</a>
+    <a href="#temoigner">Témoigner</a>
+  </nav>
 </header>
 
-<main>
-  <section id="testimony-page" hidden>
-    <div id="testimony-content"></div>
-  </section>
-  <section id="chronologie">
-    <div class="filters" id="filters" aria-label="Filtres de chronologie">
-      <fieldset class="filter-group">
-        <legend>Type</legend>
-        <label for="filter-type-trigger">Catégorie d'événement</label>
-        <input type="hidden" id="filter-type" value="">
-        <div class="filter-dropdown" id="filter-type-dropdown">
-          <button class="filter-dropdown-trigger" id="filter-type-trigger" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="filter-type-options">
-            <span class="filter-dropdown-value">Tous les types</span><span aria-hidden="true">▾</span>
-          </button>
-          <div class="filter-dropdown-menu" id="filter-type-options" role="listbox" aria-label="Catégorie d'événement" hidden>
-            <button type="button" role="option" data-value="" aria-selected="true">Tous les types</button>
-            <button type="button" role="option" data-value="violence" aria-selected="false">Violence</button>
-            <button type="button" role="option" data-value="judiciaire" aria-selected="false">Judiciaire</button>
-            <button type="button" role="option" data-value="menaces" aria-selected="false">Menaces</button>
-            <button type="button" role="option" data-value="administratif" aria-selected="false">Administratif</button>
-          </div>
-        </div>
-      </fieldset>
-      <fieldset class="filter-group filter-period">
-        <legend>Date de début</legend>
-        <div class="date-filter-pair">
-          <label for="filter-date-from">Du</label>
-          <input id="filter-date-from" type="date">
-        </div>
-      </fieldset>
-      <fieldset class="filter-group filter-period">
-        <legend>Date de fin</legend>
-        <div class="date-filter-pair">
-          <label for="filter-date-to">Au</label>
-          <input id="filter-date-to" type="date">
-        </div>
-      </fieldset>
-      <fieldset class="filter-group">
-        <legend>Source</legend>
-        <label for="filter-source-trigger">Type de source</label>
-        <input type="hidden" id="filter-source" value="">
-        <div class="filter-dropdown" id="filter-source-dropdown">
-          <button class="filter-dropdown-trigger" id="filter-source-trigger" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="filter-source-options">
-            <span class="filter-dropdown-value">Toutes les sources</span><span aria-hidden="true">▾</span>
-          </button>
-          <div class="filter-dropdown-menu" id="filter-source-options" role="listbox" aria-label="Type de source" hidden>
-            <button type="button" role="option" data-value="" aria-selected="true">Toutes les sources</button>
-            <button type="button" role="option" data-value="press" aria-selected="false">Presse</button>
-            <button type="button" role="option" data-value="testimony" aria-selected="false">Témoignages</button>
-            <button type="button" role="option" data-value="other" aria-selected="false">Autres</button>
-          </div>
-        </div>
-      </fieldset>
-      <fieldset class="filter-group">
-        <legend>Images</legend>
-        <button id="filter-images" type="button" aria-pressed="false">Avec images</button>
-      </fieldset>
-      <p id="filter-count" role="status" aria-live="polite"></p>
-      <button id="filter-reset" type="button">Réinitialiser les filtres</button>
-    </div>
-    <div class="layout">
-      <div class="event-details" id="event-details" data-active-panel="both" data-has-media="false" data-has-sources="false">
-        <aside class="box media" id="media-panel" aria-label="Photos et vidéos"><h3>Photos et vidéos</h3><div id="media"></div></aside>
-        <aside class="box sources" id="sources-panel" aria-label="Sources"><h3>Sources</h3><div id="sources"></div></aside>
+<main id="contenu" tabindex="-1">
+  <section id="page-chronologie">
+    <div class="hero">
+      <div class="hero-text">
+        <h1>Violences d’extrême droite à Nice</h1>
+        <p id="hero-summary"></p>
+        <div class="logos" data-logos></div>
       </div>
-      <ol class="timeline" id="timeline"></ol>
+      <svg class="arrows" viewBox="230 110 680 680" aria-hidden="true" focusable="false">
+        <defs><path id="arrow" d="M0 0 170-85V-33H1400V33H170V85Z"/></defs>
+        <use href="#arrow" transform="translate(258 487) rotate(-45)" fill="#fff"/>
+        <use href="#arrow" transform="translate(293 710) rotate(-45)" fill="#000"/>
+        <use href="#arrow" transform="translate(517 745) rotate(-45)" fill="#fff"/>
+      </svg>
+    </div>
+
+    <div class="wrap">
+      <div class="filters" id="filters" role="group" aria-label="Filtres de chronologie">
+        <div class="chips" id="filter-type" role="group" aria-label="Type d’événement">
+          <button type="button" data-value="" aria-pressed="true">Tous</button>
+          <button type="button" data-value="violence" aria-pressed="false">Violence</button>
+          <button type="button" data-value="judiciaire" aria-pressed="false">Judiciaire</button>
+          <button type="button" data-value="menaces" aria-pressed="false">Menaces</button>
+          <button type="button" data-value="administratif" aria-pressed="false">Administratif</button>
+        </div>
+        <button id="filter-toggle" type="button" aria-expanded="false" aria-controls="filter-more">Plus de filtres</button>
+        <div class="filter-more" id="filter-more">
+          <label class="filter-source">
+            <select id="filter-source" aria-label="Type de source">
+              <option value="">Toutes les sources</option>
+              <option value="press">Presse</option>
+              <option value="testimony">Témoignages</option>
+              <option value="other">Autres</option>
+            </select>
+          </label>
+          <label>Du <input id="filter-date-from" type="date"></label>
+          <label>Au <input id="filter-date-to" type="date"></label>
+          <button id="filter-images" type="button" aria-pressed="false">Avec images</button>
+        </div>
+      </div>
+      <div class="results">
+        <p id="filter-count" role="status"></p>
+        <button id="filter-reset" type="button" hidden>Réinitialiser</button>
+      </div>
+
+      <div class="layout">
+        <div class="timeline" id="timeline"></div>
+        <aside class="panel" id="panel" aria-label="Détails de l’événement sélectionné">
+          <div class="details" id="event-details">
+            <p class="details-date" id="details-date"></p>
+            <div id="media"></div>
+            <div id="sources"></div>
+          </div>
+        </aside>
+      </div>
+      <p class="no-result" id="no-result" hidden>Aucun événement ne correspond à ces filtres.</p>
     </div>
   </section>
 
-  <section id="collectifs" hidden><div class="grid" id="orgs"></div></section>
-  <section id="lieux" hidden><div class="grid" id="places"></div></section>
+  <section id="page-collectifs" hidden>
+    <div class="page-head"><h1>Collectifs</h1></div>
+    <div class="wrap"><div class="grid" id="orgs"></div></div>
+  </section>
 
-  <section id="temoigner" hidden>
-    <iframe style="border:none;width:100%;" id="contact-form-irp5he" src="https://opnform.com/forms/contact-form-irp5he"></iframe><script src="https://opnform.com/widgets/opnform-sdk.min.js"></script>
-<script>
-  // Optional: example for demonstration — remove or replace with your own handlers
-  // SDK auto-resizes iframe by default.
-  
-  opnform.on('submit', function(data) {
-    console.log('Form submitted:', data);
-  });
-  
-  // More SDK methods: opnform.get('contact-form-irp5he').setField(id, value)
-  // Docs: https://docs.opnform.com/embedding/javascript-sdk
-</script>
+  <section id="page-lieux" hidden>
+    <div class="page-head"><h1>Lieux</h1></div>
+    <div class="wrap"><div class="grid" id="places"></div></div>
+  </section>
+
+  <section id="page-temoigner" hidden>
+    <div class="page-head"><h1>Témoigner</h1></div>
+    <div class="wrap form-wrap">
+      <div id="form-slot"></div>
+      <p>Le formulaire ne s’affiche pas ? <a href="https://opnform.com/forms/contact-form-irp5he" target="_blank" rel="noopener noreferrer">L’ouvrir dans un nouvel onglet</a></p>
+    </div>
+  </section>
+
+  <section id="page-testimony" hidden>
+    <article class="wrap testimony" id="testimony-content"></article>
   </section>
 </main>
+
+<footer>
+  <div class="logos" data-logos></div>
+</footer>
+
+<dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-title">
+  <div class="lightbox-head">
+    <p id="lightbox-title"></p>
+    <button id="lightbox-close" type="button">Fermer</button>
+  </div>
+  <div id="lightbox-slot"></div>
+</dialog>
+
+<noscript><p class="no-result">Ce site a besoin de JavaScript pour afficher la chronologie.</p></noscript>
 <script src="data/testimonies.js?v=4"></script>
-<script src="data/sources.js?v=14"></script>
-<script src="data/events.js?v=13"></script>
+<script src="data/sources.js?v=15"></script>
+<script src="data/events.js?v=14"></script>
 <script src="data/groups.js?v=3"></script>
 <script src="data/places.js"></script>
-<script src="script.js?v=1033"></script>
+<script src="script.js?v=2005"></script>
 </body>
 </html>
