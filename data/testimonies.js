@@ -27,7 +27,7 @@ window.APP_DATA.testimonies = [
   {
     id: "temo-10",
     verif: true,
-    text: "La police nous avait contrôlés quelque minutes avant, quand on est sorti du bar car ils avait été appelé pour un t-shirt d'appel à la haine. Mon conjoint portait un t-shirt avec l'inscription FCK RACISM, FCK INEQUALITIES. Plus tard, vers 2h du matin dans la rue perpendiculaire au Trafalbar, trois hommes sont arrivé derrière nous et nous ont frappés avant de s'enfuir rejoindre un plus gros groupe. La police est arrivée bien après qu'ils se soient enfuis et nous ont dit avoir vu que ce groupe nous attendait à la sortie du bar et qu'il nous suivait... pourtant ils ne nous ont pas prévenu et personne ne nous a protégé. Nous avons porté plainte le dimanche après-midi.",
+    text: "La police nous avait contrôlés quelque minutes avant, quand on est sortis du bar car ils avaient été appelés pour un t-shirt d'appel à la haine. Mon conjoint portait un t-shirt avec l'inscription FCK RACISM, FCK INEQUALITIES. Plus tard, vers 2h du matin dans la rue perpendiculaire au Trafalbar, trois hommes sont arrivés derrière nous et nous ont frappés avant de s'enfuir rejoindre un plus gros groupe. La police est arrivée bien après qu'ils se soient enfuis et nous ont dit avoir vu que ce groupe nous attendait à la sortie du bar et qu'il nous suivait... pourtant ils ne nous ont pas prévenu et personne ne nous a protégé. Nous avons porté plainte le dimanche après-midi.",
     media: [],
   }
 ];
