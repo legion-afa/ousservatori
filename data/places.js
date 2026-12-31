@@ -1,7 +1,7 @@
 window.APP_DATA = window.APP_DATA || {};
 window.APP_DATA.places = [
   ["Lou Barri", "Local d'Aquila Popularis, ouvert en 2026 entre le 45 et le 49 de la rue Auguste Gal. Dispose de deux étages et de stocks de matériel militant.", "lou-barri.jpg"],
-  ["The Sailor's Pub", "Bar du Vieux-Nice, lieu de rassemblement régulier des fascistes Niçois.", "sailors-pub.jpg"],
+  ["The Sailor's Pub", "Bar du vieux Nice, lieu de rassemblement régulier des fascistes Niçois.", "sailors-pub.jpg"],
   ["Chapelle de la Visitation", "Lieu de culte traditionaliste, décrit comme intégré aux réseaux fascistes locaux.", "visitation.jpg"],
   ["Statue de Jeanne d'Arc de Missor", "Devant l'église Sainte-Jeanne-d'Arc. Son esplanade accueille des rassemblements identitaires controversés depuis 2024.", "jeanne-darc.jpg"],
   ["Église Sainte Rita", "Aussi appellée Église de l'Annonciation ou Chapelle Saint Jaume, elle est fréquentée par plusieurs membres de collectifs violents.", "annonciation.jpg"],

@@ -24,4 +24,10 @@ window.APP_DATA.testimonies = [
     text: "En début de soirée, au niveau du lavoir et plus bas dans la rue, la moitié de notre groupe croise Paul P. qui fait le mec et qui nous compte en mode 1,2,3,4,5,6. Une demi-heure après, on est devant l'Akathor et on croise un faf qu'on voit souvent aussi (bonnet Lacoste). [Un de mes amis] lance un 'attention y'a les fafs', le mec en question s'excite sur lui à coup de 'ouais y'a les fafs tu va faire quoi' donc je m'interpose, à un moment il se rapproche, je le pousse mais rien de plus. Le groupe nous sépare et il commence à se réunir, on décide de bouger vers Pera à l'épicerie. Notre groupe se sépare à nouveau, la moitié étant dans l'épicerie. Les fafs nous ont sûrement suivi, puisque vers le tabac ils commencent à nous frapper à 12 contre 4. Je vois [un de mes amis] qui se fait prendre dans un coin contre la vitrine d'un restau à coups de chaises par 4 mecs, [un autre] qui prend des coups dans la bouche. J'ai trois fafs devant moi et quand je commence à me défendre ils partent en courant, notamment celui avec le bonnet Lacoste. Après ça, je vois aussi [un autre ami] qui se fait courser par 5 mecs. On les a croisé trois heures après, faisant des saluts nazis.",
     media: [],
   },
+  {
+    id: "temo-10",
+    verif: true,
+    text: "La police nous avait contrôlés quelque minutes avant, quand on est sorti du bar car ils avait été appelé pour un t-shirt d'appel à la haine. Mon conjoint portait un t-shirt avec l'inscription FCK RACISM, FCK INEQUALITIES. Plus tard, vers 2h du matin dans la rue perpendiculaire au Trafalbar, trois hommes sont arrivé derrière nous et nous ont frappés avant de s'enfuir rejoindre un plus gros groupe. La police est arrivée bien après qu'ils se soient enfuis et nous ont dit avoir vu que ce groupe nous attendait à la sortie du bar et qu'il nous suivait... pourtant ils ne nous ont pas prévenu et personne ne nous a protégé. Nous avons porté plainte le dimanche après-midi.",
+    media: [],
+  }
 ];

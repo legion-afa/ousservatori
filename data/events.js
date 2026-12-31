@@ -3,7 +3,7 @@ window.APP_DATA.events = [
   {
     d: "2005-12-28",
     t: ["violence"],
-    x: "Distribution de « soupes identitaires » au porc dans le Vieux-Nice et sur le Port par l'association Soulidarietà, proche du Bloc Identitaire, et par les Jeunesses identitaires proches de Philippe Vardon.",
+    x: "Distribution de « soupes identitaires » au porc dans le vieux Nice et sur le Port par l'association Soulidarietà, proche du Bloc Identitaire, et par les Jeunesses identitaires proches de Philippe Vardon.",
     s: ["lm05", "hu05"],
     media: [],
   },
@@ -66,7 +66,7 @@ window.APP_DATA.events = [
   {
     d: "2026-02-01",
     t: ["violence"],
-    x: "Agression raciste d'un homme par un petit groupe dans le Vieux-Nice. Paul P. sera identifié comme l'un des agresseurs.",
+    x: "Agression raciste d'un homme par un petit groupe dans le vieux Nice. Paul P. sera identifié comme l'un des agresseurs.",
     s: ["nm26a"],
     media: [],
   },
@@ -80,7 +80,7 @@ window.APP_DATA.events = [
   {
     d: "2026-03-14",
     t: ["violence"],
-    x: "Passage à tabac de deux personnes dans le Vieux-Nice par Paul P. et deux autres jeunes hommes.",
+    x: "Passage à tabac de deux personnes dans le vieux Nice par Paul P. et deux autres jeunes hommes.",
     s: [],
     media: [
       {
@@ -268,7 +268,7 @@ window.APP_DATA.events = [
   {
     d: "2026-03",
     t: ["administratif"],
-    x: "Stickers à l'effigie d'Hitler avec le slogan 'Nice c'est l'Allemagne' collés dans le Vieux-Nice, posés par un militant de la section jeunesse d'Aquila Popularis.",
+    x: "Stickers à l'effigie d'Hitler avec le slogan 'Nice c'est l'Allemagne' collés dans le vieux Nice, posés par un militant de la section jeunesse d'Aquila Popularis.",
     s: ["nmHitler", "fr3Hitler", "idd"],
     media: [
       {
@@ -324,6 +324,13 @@ window.APP_DATA.events = [
     t: ["violence"],
     x: "Attaque d'un groupe de 4 personnes à coups de chaises devant l'épicerie de la rue du Marché par une douzaine de militants d'extrême droite effectuant des saluts nazis.",
     s: ["temo-8", "temo-9"],
+    media: [],
+  },
+  {
+    d: "2026-12-06",
+    t: ["violence"],
+    x: "Attaque d'un couple pour avoir porté un t-shirt « FCK RACISM, FCK INEQUALITIES » par trois hommes appartenant à un plus grand groupe aux alentours du Trafalbar, dans le vieux Nice, vers 2h du matin.",
+    s: ["temo-10"],
     media: [],
   }
 ].sort((a, b) => b.d.localeCompare(a.d));
