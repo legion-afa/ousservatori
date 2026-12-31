@@ -7,17 +7,9 @@ const PRESS_SOURCE_IDS = new Set([
   "nmLGBT", "nmSpag", "nmAdin", "acSpag", "nmHitler", "fr3Hitler", "nm2020",
   "nmNN1", "nmNN2", "nmNN3", "nmRixe", "fr3QDP",
 ]);
-const TESTIMONY_SOURCE_IDS = new Set([
-  "temo", "temo-6", "temo-7", "temo-8", "temo-9", "temo-10"
-]);
 
 [
   ["temo", "Témoignage non public", "", ""],
-  ["temo-6", "Témoignage public n°6", "", "#temo-6"],
-  ["temo-7", "Témoignage public n°7", "", "#temo-7"],
-  ["temo-8", "Témoignage public n°8", "", "#temo-8"],
-  ["temo-9", "Témoignage public n°9", "", "#temo-9"],
-  ["temo-10", "Témoignage public n°9", "", "#temo-10"],
   ["idd", "Identification par l'Ousservatori", "", ""],
   ["lm05", "Le Monde", "30/12/2005", "https://www.lemonde.fr/societe/article/2005/12/30/une-soupe-au-porc-pour-les-sans-abri-cree-la-polemique-a-nice_725765_3224.html"],
   ["hu05", "L'Humanité", "23/12/2005", "https://www.humanite.fr/societe/extreme-droite/a-nice-la-tres-mauvaise-soupe-du-bloc-identitaire"],
@@ -67,6 +59,17 @@ const TESTIMONY_SOURCE_IDS = new Set([
     date: isUrl(date) ? "" : date,
     url: url || (isUrl(date) ? date : ""),
     press: PRESS_SOURCE_IDS.has(id),
-    testimony: TESTIMONY_SOURCE_IDS.has(id),
+    testimony: id === "temo",
+  };
+});
+
+/* Témoignages publics : ajoutés automatiquement comme sources depuis testimonies.js. */
+window.APP_DATA.testimonies.forEach(({ id }) => {
+  window.APP_DATA.sources[id] = {
+    label: `Témoignage public n°${id.slice("temo-".length)}`,
+    date: "",
+    url: `#${id}`,
+    press: false,
+    testimony: true,
   };
 });
